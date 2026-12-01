@@ -1,0 +1,311 @@
+{
+  "id": "hk-taipei-2026",
+  "title": "Hong Kong \u2192 Taipei",
+  "brand": "Travel Planner",
+  "dates": {
+    "start": "2026-12-17",
+    "end": "2026-12-19",
+    "label": "Dec 17\u201319, 2026"
+  },
+  "origin": "Hong Kong",
+  "destination": "Taipei",
+  "days": [
+    {
+      "id": "day-1",
+      "date": "2026-12-17",
+      "label": "Day 1",
+      "subtitle": "Depart HK \u00b7 Arrive Taipei",
+      "stops": [
+        {
+          "id": "d1-hkg",
+          "name": "Hong Kong International Airport",
+          "time": "07:40",
+          "category": "airport",
+          "note": "Check in for morning flight to Taipei.",
+          "lat": 22.308046,
+          "lng": 113.91848
+        },
+        {
+          "id": "d1-tpe",
+          "name": "Taoyuan International Airport (TPE)",
+          "time": "09:35",
+          "category": "airport",
+          "note": "Arrive Terminal 1 \u00b7 immigration & SIM pickup.",
+          "lat": 25.079651,
+          "lng": 121.234217
+        },
+        {
+          "id": "d1-mrt",
+          "name": "Airport MRT \u00b7 Taipei Main Station",
+          "time": "11:15",
+          "category": "transit",
+          "note": "Express train into the city center.",
+          "lat": 25.047924,
+          "lng": 121.517081
+        },
+        {
+          "id": "d1-hotel",
+          "name": "Hotel check-in \u00b7 Zhongshan",
+          "time": "12:30",
+          "category": "stay",
+          "note": "Drop bags near Nanjing Fuxing MRT.",
+          "lat": 25.0524,
+          "lng": 121.544
+        },
+        {
+          "id": "d1-lunch",
+          "name": "Beef noodle lunch \u00b7 Yongkang Street",
+          "time": "13:30",
+          "category": "food",
+          "note": "Classic Taiwanese beef noodles near Dongmen.",
+          "lat": 25.04182,
+          "lng": 121.53192
+        },
+        {
+          "id": "d1-cksmh",
+          "name": "Chiang Kai-shek Memorial Hall",
+          "time": "15:00",
+          "category": "sight",
+          "note": "Gate ceremony & Liberty Square stroll.",
+          "lat": 25.034563,
+          "lng": 121.521925
+        },
+        {
+          "id": "d1-ximen",
+          "name": "Ximending evening walk",
+          "time": "18:00",
+          "category": "sight",
+          "note": "Neon streets, street snacks, Red House.",
+          "lat": 25.04219,
+          "lng": 121.50812
+        }
+      ],
+      "legs": [
+        {
+          "from": "d1-hkg",
+          "to": "d1-tpe",
+          "mode": "flight",
+          "label": "Flight HX254",
+          "durationMin": 105
+        },
+        {
+          "from": "d1-tpe",
+          "to": "d1-mrt",
+          "mode": "mrt",
+          "label": "Airport Express",
+          "durationMin": 40
+        },
+        {
+          "from": "d1-mrt",
+          "to": "d1-hotel",
+          "mode": "mrt",
+          "label": "Orange Line",
+          "durationMin": 15
+        },
+        {
+          "from": "d1-hotel",
+          "to": "d1-lunch",
+          "mode": "walk",
+          "label": "via Dongmen",
+          "durationMin": 18
+        },
+        {
+          "from": "d1-lunch",
+          "to": "d1-cksmh",
+          "mode": "mrt",
+          "label": "Red Line",
+          "durationMin": 12
+        },
+        {
+          "from": "d1-cksmh",
+          "to": "d1-ximen",
+          "mode": "mrt",
+          "label": "Green Line",
+          "durationMin": 10
+        }
+      ]
+    },
+    {
+      "id": "day-2",
+      "date": "2026-12-18",
+      "label": "Day 2",
+      "subtitle": "Temples \u00b7 Museums \u00b7 Night market",
+      "stops": [
+        {
+          "id": "d2-breakfast",
+          "name": "Breakfast \u00b7 Yonghe Soy Milk",
+          "time": "08:30",
+          "category": "food",
+          "note": "Shao bing, soy milk, and egg crepes.",
+          "lat": 25.04295,
+          "lng": 121.51948
+        },
+        {
+          "id": "d2-longshan",
+          "name": "Longshan Temple",
+          "time": "10:00",
+          "category": "sight",
+          "note": "Incense, courtyards, and local worship.",
+          "lat": 25.03728,
+          "lng": 121.49987
+        },
+        {
+          "id": "d2-bopiliao",
+          "name": "Bopiliao Historic Block",
+          "time": "11:15",
+          "category": "sight",
+          "note": "Qing-era lanes next to the temple.",
+          "lat": 25.03662,
+          "lng": 121.50098
+        },
+        {
+          "id": "d2-npm",
+          "name": "National Palace Museum",
+          "time": "13:30",
+          "category": "sight",
+          "note": "Jadeite cabbage & porcelain highlights.",
+          "lat": 25.102355,
+          "lng": 121.548507
+        },
+        {
+          "id": "d2-xiangshan",
+          "name": "Elephant Mountain sunset",
+          "time": "17:00",
+          "category": "sight",
+          "note": "Short hike for Taipei 101 skyline views.",
+          "lat": 25.02704,
+          "lng": 121.57702
+        },
+        {
+          "id": "d2-shilin",
+          "name": "Shilin night market dinner",
+          "time": "18:30",
+          "category": "food",
+          "note": "Oyster omelette, stinky tofu, bubble tea.",
+          "lat": 25.08818,
+          "lng": 121.52404
+        }
+      ],
+      "legs": [
+        {
+          "from": "d2-breakfast",
+          "to": "d2-longshan",
+          "mode": "mrt",
+          "label": "Blue Line",
+          "durationMin": 14
+        },
+        {
+          "from": "d2-longshan",
+          "to": "d2-bopiliao",
+          "mode": "walk",
+          "label": "nearby",
+          "durationMin": 5
+        },
+        {
+          "from": "d2-bopiliao",
+          "to": "d2-npm",
+          "mode": "mrt",
+          "label": "MRT + bus R30",
+          "durationMin": 45
+        },
+        {
+          "from": "d2-npm",
+          "to": "d2-xiangshan",
+          "mode": "taxi",
+          "label": "across town",
+          "durationMin": 35
+        },
+        {
+          "from": "d2-xiangshan",
+          "to": "d2-shilin",
+          "mode": "mrt",
+          "label": "Red Line",
+          "durationMin": 40
+        }
+      ]
+    },
+    {
+      "id": "day-3",
+      "date": "2026-12-19",
+      "label": "Day 3",
+      "subtitle": "Skyline \u00b7 Culture \u00b7 Fly home",
+      "stops": [
+        {
+          "id": "d3-101",
+          "name": "Taipei 101 Observatory",
+          "time": "09:30",
+          "category": "sight",
+          "note": "Morning views before weekend crowds.",
+          "lat": 25.033964,
+          "lng": 121.564468
+        },
+        {
+          "id": "d3-songshan",
+          "name": "Songshan Cultural & Creative Park",
+          "time": "11:30",
+          "category": "sight",
+          "note": "Design shops in a former tobacco factory.",
+          "lat": 25.04389,
+          "lng": 121.56056
+        },
+        {
+          "id": "d3-raohe",
+          "name": "Raohe Night Market \u00b7 early snacks",
+          "time": "15:00",
+          "category": "food",
+          "note": "Pepper buns at the east gate before leaving.",
+          "lat": 25.05088,
+          "lng": 121.57752
+        },
+        {
+          "id": "d3-mrt",
+          "name": "Taipei Main \u00b7 Airport MRT",
+          "time": "16:30",
+          "category": "transit",
+          "note": "Board Express toward TPE.",
+          "lat": 25.047924,
+          "lng": 121.517081
+        },
+        {
+          "id": "d3-tpe",
+          "name": "Taoyuan International Airport",
+          "time": "17:45",
+          "category": "airport",
+          "note": "Evening departure back to Hong Kong.",
+          "lat": 25.079651,
+          "lng": 121.234217
+        }
+      ],
+      "legs": [
+        {
+          "from": "d3-101",
+          "to": "d3-songshan",
+          "mode": "walk",
+          "label": "via Songshan Rd",
+          "durationMin": 20
+        },
+        {
+          "from": "d3-songshan",
+          "to": "d3-raohe",
+          "mode": "mrt",
+          "label": "Green Line",
+          "durationMin": 12
+        },
+        {
+          "from": "d3-raohe",
+          "to": "d3-mrt",
+          "mode": "mrt",
+          "label": "Blue Line",
+          "durationMin": 25
+        },
+        {
+          "from": "d3-mrt",
+          "to": "d3-tpe",
+          "mode": "mrt",
+          "label": "Airport Express",
+          "durationMin": 40
+        }
+      ]
+    }
+  ]
+}
